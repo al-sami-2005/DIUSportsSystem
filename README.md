@@ -2,7 +2,7 @@
 
 A polished, console-based Object-Oriented Programming (OOP) application built in Java. This was developed as an academic project to manage sports tournaments, specifically tailored for handling football and cricket events.
 
-The focus of this project is on clean OOP principles and core Java functionality. 
+The focus of this project is on clean OOP principles and core Java functionality suitable for small tournament 
 
 ## 🚀 Key Features
 
